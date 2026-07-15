@@ -1,0 +1,5 @@
+# Java compiled output
+*.class
+
+# Submission archive
+*.zip
